@@ -1,0 +1,10 @@
+boyre_moore.cpp
+ford_fulkerson.cpp
+huffman.cpp
+kmp.cpp
+knapsack_01.cpp
+knapsack_fractional.cpp
+lcs.cpp
+modular_arithmetic.cpp
+naive_string_matching.cpp
+sorting.cpp
